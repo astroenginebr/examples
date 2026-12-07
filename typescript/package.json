@@ -1,0 +1,2 @@
+{"name":"astro-typescript-example","private":true,"type":"module","scripts":{"typecheck":"tsc --noEmit"},"devDependencies":{"typescript":"^5.7.0","@types/node":"^20.17.0"}}
+
