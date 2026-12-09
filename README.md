@@ -11,6 +11,7 @@ Small, independent examples built against Astro Engine's current public develope
 | [`php/`](php/) | Session creation and raw-body HMAC validation |
 | [`laravel/`](laravel/) | Controller examples and raw-body middleware notes |
 | [`python/`](python/) | Standard-library client and webhook verifier |
+| [`embedded-react/`](embedded-react/) | Embedded checkout inside a React/Next.js app with [`@astroenginebr/js`](https://www.npmjs.com/package/@astroenginebr/js) |
 
 All examples use `POST /developer/v1/checkout-sessions` with a server-side `x-api-key`. The checkout slug and price ID must already exist in your Astro account. Never expose `ASTRO_API_KEY` or `ASTRO_WEBHOOK_SECRET` to browser code.
 
